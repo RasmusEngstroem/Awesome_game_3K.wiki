@@ -1,4 +1,4 @@
-Because of inheritance, many of the methods/functions are passed down through inheritance and used several places.
+Because of inheritance, many of the methods/functions are repeated several places.
 
 Player:
 
